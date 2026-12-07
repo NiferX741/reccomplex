@@ -1,0 +1,47 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '5.1.77'
+}
+
+version = '1.0.0+1.16.5'
+group = 'ivorius.reccomplex'
+archivesBaseName = 'reccomplex'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+sourceCompatibility = '1.8'
+targetCompatibility = '1.8'
+
+minecraft {
+    mappings channel: 'official', version: '1.16.5'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods {
+                reccomplex {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+sourceSets.main.java.srcDir '../common/src/main/java'
+sourceSets.main.resources.srcDir '../common/src/main/resources'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.16.5-36.2.42'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    sourceCompatibility = '1.8'
+    targetCompatibility = '1.8'
+}
+
+jar.finalizedBy('reobfJar')

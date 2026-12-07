@@ -1,0 +1,351 @@
+item.blockSelector.name=Block Selector
+item.blockSelectorFloating.name=Floating Block Selector
+item.inventoryGenerationTag.name=Inventory Generation Tag
+item.inventoryGenerationSingleTag.name=Single Item Generation Tag
+item.inventoryGenerationComponentTag.name=Item Generation Component Tag
+item.artifactGenerationTag.name=Artifact Generation Tag
+item.bookGenerationTag.name=Book Generation Tag
+
+tile.negativeSpace.name=Generic Space
+tile.negativeSpace.meta.0.name=Space (0 ~ Negative Space)
+tile.negativeSpace.meta.1.name=Space (1 ~ Natural Air)
+tile.negativeSpace.meta.2.name=Space (2)
+tile.negativeSpace.meta.3.name=Space (3)
+tile.negativeSpace.meta.4.name=Space (4)
+tile.negativeSpace.meta.5.name=Space (5)
+tile.negativeSpace.meta.6.name=Space (6)
+tile.negativeSpace.meta.7.name=Space (7)
+tile.negativeSpace.meta.8.name=Space (8)
+tile.negativeSpace.meta.9.name=Space (9)
+tile.negativeSpace.meta.10.name=Space (10)
+tile.negativeSpace.meta.11.name=Space (11)
+tile.negativeSpace.meta.12.name=Space (12)
+tile.negativeSpace.meta.13.name=Space (13)
+tile.negativeSpace.meta.14.name=Space (14)
+tile.negativeSpace.meta.15.name=Space (15)
+tile.naturalFloor.name=Generic Solid
+tile.naturalFloor.meta.0.name=Solid (0 ~ Natural Floor)
+tile.naturalFloor.meta.1.name=Solid (1 ~ Barrier)
+tile.naturalFloor.meta.2.name=Solid (2)
+tile.naturalFloor.meta.3.name=Solid (3)
+tile.naturalFloor.meta.4.name=Solid (4)
+tile.naturalFloor.meta.5.name=Solid (5)
+tile.naturalFloor.meta.6.name=Solid (6)
+tile.naturalFloor.meta.7.name=Solid (7)
+tile.naturalFloor.meta.8.name=Solid (8)
+tile.naturalFloor.meta.9.name=Solid (9)
+tile.naturalFloor.meta.10.name=Solid (10)
+tile.naturalFloor.meta.11.name=Solid (11)
+tile.naturalFloor.meta.12.name=Solid (12)
+tile.naturalFloor.meta.13.name=Solid (13)
+tile.naturalFloor.meta.14.name=Solid (14)
+tile.naturalFloor.meta.15.name=Solid (15)
+tile.structureGenerator.name=Structure Generator
+tile.mazeGenerator.name=Maze Generator
+tile.spawnCommand.name=Spawn Command Block
+tile.spawn_script.name=Spawn Script Block
+
+itemGroup.structureTools=Structure Tools
+itemGroup.inventoryGenerators=Inventory Generators
+
+commands.rc.noEntityInfo=The entity does not contain structure info! This is a bug!
+
+commands.structure.notGeneric=Structure '%s' is not generic!
+commands.structure.notRegistered=No structure found by name '%s'!
+
+commands.strucExport.usage=/#export [blueprintName]
+
+commands.strucEdit.usage=/#edit <structureName>
+
+commands.strucGen.usage=/#gen <structureName> [x] [z] [dimension]
+commands.strucGen.noStructure=No structure registered by the name of '%s'
+
+commands.strucImport.usage=/#import <structureName> [x] [y] [z]
+commands.strucImport.noStructure=No structure registered by the name of '%s'
+
+commands.selectSet.usage=/#select <both|clear|point1|point2> [x] [y] [z]
+commands.selectSet.get=Selection: %s to %s
+commands.selectSet.point.none=§onowhere§r
+
+commands.selectShift.usage=/#shift <x> <y> <z>
+commands.selectCrop.usage=/#crop
+commands.selectShrink.usage=/#shrink <x> <y> <z>
+commands.selectExpand.usage=/#expand <x> <y> <z>
+
+commands.selectModify.noSelection=Player does not have a complete selection
+commands.selectModify.invalidMetadata=Metadata must be entered like '0,1,5', but was '%s'
+
+commands.selectFill.usage=/#fill <block> [metadata1,metadata2,metadata3...]
+
+commands.selectReplace.usage=/#replace <source> <dest> [srcmetadata1,metadata2,metadata3...] [destmetadata1,metadata2,metadata3...]
+
+commands.selectFillSphere.usage=/#sphere <block> [metadata1,metadata2,metadata3...]
+
+commands.selectFloor.usage=/#floor [expansion]
+commands.selectSpace.usage=/#space[ [distance-to-floor] [max-closed-sides]
+commands.selectNatural.usage=/#natural [/#floor-expansion]
+
+commands.strucReload.usage=/#reload <structureName> [x] [y] [z]
+commands.strucReload.success=Reloaded all structures and inventory generators
+
+commands.selectCopy.usage=/#copy
+commands.selectCopy.success=Copied %s, %s, %s to %s, %s, %s to clipboard
+
+commands.strucPaste.usage=/#paste [x] [y] [z] [rotation] [mirror:true|false]
+commands.strucPaste.noClipboard=You have to copy an area first!
+commands.strucPasteGen.usage=/#pastegen [x] [y] [z] [rotation] [mirror:true|false]
+
+commands.selectMove.usage=/#move <x> <y> <z> [clockwise-rotations] [mirror x:true|false]
+
+commands.selectDuplicate.usage=/#duplicate <x> <y> <z> [clockwise-rotations] [mirror x:true|false]
+
+commands.rcpreview.usage=/#preview <none|bounds|shape>
+commands.rcpreview.invalid=Invalid preview type
+commands.rcpreview.success=Preview type set to '%s'
+
+commands.rc.noOperation=No currently queued operation
+commands.rc.queuedOp=Operation in preview - %s or %s
+commands.rcconfirm.usage=/#confirm
+commands.rcconfirm.run=Run the operation
+commands.rccancel.usage=/#cancel
+commands.rccancel.run=Cancel the operation
+
+commands.strucImportSchematic.usage=/#importschematic <x> <y> <z> <schematic name>
+commands.strucImportSchematic.missing=The file '%s' was not found in %s
+commands.strucImportSchematic.format=The file '%s' has an unsupported format (%s)
+
+commands.strucExportSchematic.usage=/#exportschematic <schematic name>
+commands.strucExportSchematic.success=Exported schematic to '%s'
+
+commands.biomedict.usage=/#biomedict <get|list> id (get: Biome ID, list: Biome Type ID)
+commands.biomedict.get=Biome Types for %s: %s
+commands.biomedict.get.number=%s biomes
+commands.biomedict.list=Biomes of Type %s: %s
+commands.biomedict.list.number=%s biome types
+commands.biomedict.nobiome=No Biome with the ID '%s'
+commands.biomedict.notype=No Biome Type with the ID '%s'
+
+commands.dimensiondict.usage=/#dimensiondict <get|list> id (get: Dimension ID, list: Dimension Type ID)
+commands.dimensiondict.get=Dimension Types for %d: %s
+commands.dimensiondict.get.number=%s dimensions
+commands.dimensiondict.list=Dimensions of Type %s: %s
+commands.dimensiondict.list.number=%s types
+
+commands.rcvisual.usage=/#visual rulers <true|false>
+commands.rcvisual.enabled='%s' successfully enabled
+commands.rcvisual.disabled='%s' successfully disabled
+
+commands.whatisthis.usage=/#whatisthis [x] [y] [z]
+commands.whatisthis.none=There is nothing here!
+commands.whatisthis.one=This is: %s
+commands.whatisthis.many=This is any, or all of: %s
+
+commands.rclookup.usage=/#lookup <structure>
+commands.rclookup.reply.silent=%s: §bInactive§r, By: '%s', %s
+commands.rclookup.reply.generates=%s: §bGenerates§r, By: '%s', %s
+commands.rclookup.reply.noauthor=§oUnknown§r
+commands.rclookup.reply.nolink=§oNo link provided§r
+commands.rclookup.reply.comment=Comment: %s
+
+commands.rclist.usage=/#list [page]
+commands.rclist.previous=Previous Page
+commands.rclist.next=Next Page
+
+commands.rcsearch.usage=/#search
+commands.rcsearch.lookup=Look Up
+
+commands.rcfiles.usage=/#files
+
+inventoryGen.vanilla=Vanilla Generator
+inventoryGen.custom=Custom Generator
+inventoryGen.create=Create New Generator
+inventoryGen.none=No Generator
+inventoryGen.mod=Mod Generator
+inventoryGen.active=%sActive%s
+inventoryGen.inactive=%sInactive%s
+
+guiGenericInventory.save=Save
+guiGenericInventory.minMax=Min: %s, Max: %s
+guiGenericInventory.minMaxItems=Min Items: %s, Max Items: %s
+guiGenericInventory.weightNumber=Weight: %s
+
+inventorygen.save.success=Exported inventory generator to '%s'
+inventorygen.save.failure=Failed to export inventory generator to '%s'
+
+structure.save.failure=Failed to save structure to file '%s'
+structure.save.success=Saved structure to file '%s'
+structure.delete.failure=Failed to delete structure in file '%s'
+structure.delete.success=Deleted structure structure in file '%s'
+
+structures.gui.true=True
+structures.gui.false=False
+
+structures.gui.random.weight=Weight
+structures.gui.random.weight.tooltip=Weight of this element for random selection.<br>§achance = weight / sum_of_all_weights§r<br>In other words, twice the weight means<br>twice as likely.
+
+structures.genY.bedrock=Bedrock
+structures.genY.bedrock.tooltip=Bottom of the world: y=0
+structures.genY.surface=Surface
+structures.genY.surface.tooltip=The topmost solid or liquid block
+structures.genY.sealevel=Sealevel
+structures.genY.sealevel.tooltip=The ocean height: y=63
+structures.genY.underwater=Ocean Floor
+structures.genY.underwater.tooltip=The topmost solid block
+structures.genY.top=Top (Sky)
+structures.genY.top.tooltip=Top of the world: y=255
+structures.genY.lowestedge=Lowest Edge (Ocean Floor)
+structures.genY.lowestedge.tooltip=Like ocean floor, but buried as much as needed
+
+reccomplex.configgui.title=Structure Gen Config
+reccomplex.configgui.ctgy.general=General
+reccomplex.configgui.ctgy.general.tooltip=General Settings
+reccomplex.configgui.ctgy.visual=Visual
+reccomplex.configgui.ctgy.visual.tooltip=Visual Settings
+reccomplex.configgui.ctgy.balancing=Balancing
+reccomplex.configgui.ctgy.balancing.tooltip=Settings affecting the mod's balancing
+reccomplex.configgui.ctgy.controls=Controls
+reccomplex.configgui.ctgy.controls.tooltip=Settings affecting the controls
+
+reccomplex.structure.rotatable.true=§aRotatable§r
+reccomplex.structure.rotatable.false=§eNot Rotatable§r
+reccomplex.structure.rotatable.tooltip=Whether the structure can rotate.<br>This may need to be set to false<br>for some TileEntities or Entities.
+reccomplex.structure.mirrorable.true=§aMirrorable§r
+reccomplex.structure.mirrorable.false=§eNot Mirrorable§r
+reccomplex.structure.mirrorable.tooltip=Whether the structure can be mirrored.<br>This may need to be set to false<br>for some TileEntities or Entities.
+reccomplex.structure.randomrange=Randomized between the two values.
+
+reccomplex.structure.id=Structure ID
+reccomplex.structure.id.tooltip=Unique Identifier for the structure
+reccomplex.structure.savePath=Saving in %s
+reccomplex.structure.deleteOther.true=%sDel.%s from %s
+reccomplex.structure.deleteOther.false=%sKeeping%s in %s
+reccomplex.structure.deleteOther.tooltip=Note: Structures in the %s<br>folder take loading precedence<br>over those in the %s folder.
+
+reccomplex.structure.generation.id=Generation ID
+reccomplex.structure.generation.id.tooltip=Identifier for the generation type.<br>Unique within the structure file.
+
+reccomplex.generationInfo.natural=Natural
+reccomplex.generationInfo.natural.tooltip=Randomized generation in any biome
+reccomplex.generationInfo.natural.limitation.context.world=Per World
+reccomplex.generationInfo.natural.limitation.context.dimension=Per Dimension
+reccomplex.generationInfo.natural.limitation.context.dimension.tooltip=Structure occurs x times at max, <br>per dimension.
+reccomplex.generationInfo.natural.limitation.context.x_chunks=Every X Chunks
+
+reccomplex.generationInfo.mazeComponent=Maze Component
+reccomplex.generationInfo.mazeComponent.tooltip=A room in a maze
+reccomplex.generationInfo.mazeComponent.title=In Maze: %s
+reccomplex.generationInfo.static=Static
+reccomplex.generationInfo.static.tooltip=Constant Position in a specific dimension<br>Also useful for spawn structures
+reccomplex.generationInfo.static.spawn=From Spawn %s, %s
+reccomplex.generationInfo.static.nospawn=At %s, %s
+reccomplex.generationInfo.structureList=Structure List
+reccomplex.generationInfo.structureList.tooltip=As part of a structure list<br>(Used in structure blocks)
+reccomplex.generationInfo.structureList.title=In List %s
+reccomplex.generationInfo.vanilla=Structure
+reccomplex.generationInfo.vanilla.tooltip=As part of a vanilla structure<br>(Like villages)
+reccomplex.generationInfo.vanilla.title=In Complex Structure
+
+reccomplex.transformer.natural=Natural Floor
+reccomplex.transformer.natural.tooltip=Spawns biome-native floor blocks below blocks
+reccomplex.transformer.natural.naturalExpansionDistance=Distance
+reccomplex.transformer.natural.naturalExpansionDistance.tooltip=The radius in blocks.
+reccomplex.transformer.natural.naturalExpansionRandomization=Randomization
+reccomplex.transformer.natural.naturalExpansionRandomization.tooltip=The amount of randomization in the distance.
+
+reccomplex.transformer.naturalAir=Natural Air
+reccomplex.transformer.naturalAir.tooltip=Creates air pockets around blocks
+reccomplex.transformer.naturalAir.naturalExpansionDistance=Distance
+reccomplex.transformer.naturalAir.naturalExpansionDistance.tooltip=The radius in blocks.
+reccomplex.transformer.naturalAir.naturalExpansionRandomization=Randomization
+reccomplex.transformer.naturalAir.naturalExpansionRandomization.tooltip=The amount of randomization in the distance.
+
+reccomplex.transformer.pillar=Pillar
+reccomplex.transformer.pillar.tooltiLp=Constructs pillars down to the floor
+reccomplex.transformer.replaceAll=Replace All
+reccomplex.transformer.replaceAll.tooltip=Replaces blocks uniformly
+reccomplex.transformer.replace=Replace
+reccomplex.transformer.replace.tooltip=Replaces blocks individually
+
+reccomplex.transformer.ruins=Ruins
+reccomplex.transformer.ruins.tooltip=Deconstructs and decays the structure
+reccomplex.transformer.ruins.decay.title=Decay
+reccomplex.transformer.ruins.decay.base=Base Decay
+reccomplex.transformer.ruins.decay.base.tooltip=The amount of blocks that will<br>be deleted when the structure generates.
+reccomplex.transformer.ruins.decay.chaos=Chaos
+reccomplex.transformer.ruins.decay.chaos.tooltip=The level at which the structure's<br>decay may differ within the<br>same structure.
+reccomplex.transformer.ruins.decay.density=Density
+reccomplex.transformer.ruins.decay.density.tooltip=The density of different decay progressions.<br>In short, set this low for big holes<br>and high for small holes.
+reccomplex.transformer.ruins.decay.direction=Direction
+reccomplex.transformer.ruins.decay.direction.tooltip=The direction the decay happens towards.
+reccomplex.transformer.ruins.other.title=Other
+reccomplex.transformer.ruins.erosion=Erosion
+reccomplex.transformer.ruins.erosion.tooltip=The chance for each block<br>to be replaced by a<br>'broken' version of it.
+reccomplex.transformer.ruins.vines=Vine Growth
+reccomplex.transformer.ruins.vines.tooltip=The chance for vines and moss<br>to spawn on each block.
+
+reccomplex.transformer.negativeSpace=Negative Space
+reccomplex.transformer.negativeSpace.tooltip=Makes the generation ignore blocks
+
+reccomplex.biomePreset.clear=Clear
+reccomplex.biomePreset.clear.tooltip=No Biomes
+reccomplex.biomePreset.overworld=Overworld
+reccomplex.biomePreset.overworld.tooltip=Biomes decent surface to spawn on
+reccomplex.biomePreset.underground=Underground
+reccomplex.biomePreset.underground.tooltip=Biomes with underground area
+reccomplex.biomePreset.ocean=Ocean
+reccomplex.biomePreset.ocean.tooltip=Biomes with lots of water
+
+reccomplex.dimensionPreset.clear=Clear
+reccomplex.dimensionPreset.clear.tooltip=No Dimensions
+reccomplex.dimensionPreset.overworld=Overworld
+reccomplex.dimensionPreset.overworld.tooltip=Dimensions resembling the real world surface
+reccomplex.dimensionPreset.anyplanet=Planet Surface
+reccomplex.dimensionPreset.anyplanet.tooltip=Dimensions resembling a planet-like surface
+reccomplex.dimensionPreset.nether=Nether
+reccomplex.dimensionPreset.nether.tooltip=Dimensions resembling the Nether
+reccomplex.dimensionPreset.end=End
+reccomplex.dimensionPreset.end.tooltip=Dimensions resembling the End
+
+reccomplex.weightedBlockStatePreset.clear=Clear
+reccomplex.weightedBlockStatePreset.clear.tooltip=No Blocks
+reccomplex.weightedBlockStatePreset.allWool=Wool
+reccomplex.weightedBlockStatePreset.allWool.tooltip=All 16 wool blocks
+
+reccomplex.expression.biome.tooltip=This is a §obiome expression§r.<br>Visit the wiki for syntax information.
+reccomplex.expression.dimension.tooltip=This is a §odimension expression§r.<br>Visit the wiki for syntax information.
+reccomplex.expression.block.tooltip=This is a §oblock expression§r.<br>Visit the wiki for syntax information.
+reccomplex.expression.dependency.tooltip=This is a §odependency expression§r.<br>Visit the wiki for syntax information.
+
+reccomplex.direction.up=Up (+Y)
+reccomplex.direction.down=Down (-Y)
+reccomplex.direction.north=North (-Z)
+reccomplex.direction.south=South (+Z)
+reccomplex.direction.east=East (+X)
+reccomplex.direction.west=West (-X)
+reccomplex.direction.none=None
+reccomplex.direction.random=Random
+
+reccomplex.maze.connector=Connector
+reccomplex.maze.connector.tooltip=The ID of the connector.<br>These work like electronical connectors.<br><br>§bHermaphrodite§r (default): Connects to itself.<br><br>If the ID starts with...<br>§bMale:§r Connects to female counterpart.<br>§bFemale:§r Connects to male counterpart.
+reccomplex.maze.connector.default=Default Connector
+
+reccomplex.reachability.tooltip=Describes reachability between<br>the exits of this maze component.
+reccomplex.reachability.groups.tooltip=All paths in one group<br>are reachable between<br>each other.
+reccomplex.reachability.crossconnections.tooltip=One-Way connections between<br>paths from different<br>groups.
+
+reccomplex.mazerule.connect=Connect
+reccomplex.mazerule.connect.tooltip=Ensure a path between two exits.
+reccomplex.mazerule.connectall=Connect All
+reccomplex.mazerule.connectall.tooltip=Ensure a path between all exits.
+
+reccomplex.mazerule.connect.start.tooltip=Connect any of these to<br>any of the end paths.
+reccomplex.mazerule.connect.end.tooltip=Connect any of these to<br>any of the start paths.
+
+reccomplex.worldscript.command=Run Command
+reccomplex.worldscript.command.tooltip=Runs a vanilla command
+reccomplex.worldscript.multi=Multiple
+reccomplex.worldscript.multi.tooltip=Runs multiple commands in succession.
+reccomplex.worldscript.mazeGen=Generate Maze
+reccomplex.worldscript.mazeGen.tooltip=Generates a maze from weighted components.
+reccomplex.worldscript.strucGen=Generate Structure
+reccomplex.worldscript.strucGen.tooltip=Generates a structure from weighted options.

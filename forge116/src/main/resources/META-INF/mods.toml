@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="reccomplex"
+version="1.0.0+1.16.5"
+displayName="Recurrent Complex"
+authors="Ivorius, NiferX"
+description='''Port of Recurrent Complex 0.9.7.1.2 by Ivorius (MIT) to Forge 1.16.5. Natural structures, loot and /rc commands.'''
+
+[[dependencies.reccomplex]]
+modId="forge"
+mandatory=true
+versionRange="[36,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.reccomplex]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"
